@@ -34,3 +34,19 @@ If you find the scripts simply stunning or are intrigued by this great repo, fee
 - Date added: 13/11/26 Fri
 - Create **ASCII/text-based art**/depictions of your **PNG/JPG/JPEG/WEBP images**, right in the terminal. Bingo!
 ![`ascii_art_generator.py`'s Demo.](assets/ascii_art_generator.gif)
+
+#### 4. `filter_and_move_files.py`
+- Date added: 7/12/26 Mon
+- Locate multiple files by name or by extension in your directory, then copy or cut them to a target directory.
+
+#### 5. `filter_and_delete_files.py`
+- Date added: 7/12/26 Mon
+- Locate multiple files in your directory by name and "delete" (or actually delete) the rest of them.
+
+#### 6. `list_directory_files.py`
+- Date added: 7/12/26 Mon
+- Locate multiple files by name or by type in your directory. You can also copy the result to your clipboard!
+
+#### 7. `rename_files.py`
+- Date added: 7/12/26 Mon
+- Rename multiple files in your directory by replacing a character sequence!
